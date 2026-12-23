@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="imagenes/cabecera-oscura.png">
-    <img src="imagenes/cabecera-clara.png" alt="edna · Brand & Tech Consulting. El arte de hacer que te descubran." width="100%">
+    <img src="imagenes/cabecera-clara.png" alt="edna · Brand & Tech Consulting. El arte de hacer que te descubran" width="100%">
   </picture>
 </p>
 
