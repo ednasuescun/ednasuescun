@@ -18,7 +18,7 @@
 
 **La versión larga**
 
-Estudié Psicología y cursé un máster en Neuropsicología. Sumo más de diez años entre la gestión de clientes, las ventas, los recursos humanos y las operaciones. Después amplié mi formación en marketing digital, SEO y GEO, tecnología aplicada a los negocios e inteligencia artificial.
+Estudié Psicología y cursé un máster en Neuropsicología, focalizada en el análisis de datos, la realidad virtual y la inteligencia artificial. Sumo más de diez años entre la gestión de clientes, las ventas, los recursos humanos y las operaciones. Después amplié mi formación en marketing digital, SEO y GEO, y tecnología e IA aplicadas a los negocios.
 
 Quería poder investigar una idea y desarrollarla con mis propias manos. Hoy trabajo la estrategia de una marca y también diseño su web, desarrollo una aplicación o automatizo un proceso.
 
