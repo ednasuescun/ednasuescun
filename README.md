@@ -52,5 +52,6 @@ Programo con ayuda de la IA: elijo qué merece la pena hacer, reviso lo que gene
 <p align="center">
   <a href="https://agencia-edna.vercel.app"><b>Visita mi web</b></a> ·
   <a href="https://agencia-edna.vercel.app/proyectos"><b>Proyectos</b></a> ·
-  <a href="https://agencia-edna.vercel.app/cafe-virtual"><b>Café virtual</b></a>
+  <a href="https://agencia-edna.vercel.app/cafe-virtual"><b>Café virtual</b></a> ·
+  <a href="https://www.linkedin.com/in/ednasuescun"><b>LinkedIn</b></a>
 </p>
